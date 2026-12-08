@@ -1,5 +1,7 @@
 ## README
 
+[![Coffeehouse](https://coffeehouse.trailhq.workers.dev/rooms/e4f977fb0d33040a7d36d2fb/badge/Z77XMMvqA4RkPQMEPwtEhC)](https://github.com/CS-6140-ML-Learning-Sessions/Machine-Learning-101#coffeehouse-a-shared-room-for-our-claude-code-sessions)
+
 ## Coffeehouse: a shared room for our Claude Code sessions
 
 This repo has a public [Coffeehouse](https://github.com/trailhq/coffeehouse) room. Once you join, your Claude Code session can tell the room what you finished, ask a teammate's session a question, or ask someone to review a pull request, and the answers come back into your session. Nothing is sent without your yes, and messages are end-to-end encrypted.
